@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>SamaBillet - Films et Séries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo" aria-label="SamaBillet - Accueil">
+      <img src="Logo/logo.jpg" alt="Logo SamaBillet">
+    </a>
+
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="navMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="films.html" class="nav-link">Films</a>
+      <a href="series.html" class="nav-link">Séries</a>
+    </nav>
+  </header>
+
+
+
+
+
+   
+<main>
+  <section class="hero">
+    <p class="hero-tag">BIENVENUE SUR SAMABILLET</p>
+
+    <h1>Le cinéma à portée de clic</h1>
+
+    <p class="hero-description">
+      Découvre des films et des séries pour tous tes moments.
+    </p>
+
+    <div class="categories">
+
+      <!-- Carte Films -->
+      <a href="films.html" class="category-card films-card">
+        <div class="category-content">
+          <span class="category-icon">▶</span>
+          <h2>Films</h2>
+          <p>Découvre tes films préférés.</p>
+          <span class="category-button">
+            Voir les films
+          </span>
+        </div>
+      </a>
+
+      <!-- Carte Séries -->
+      <a href="series.html" class="category-card series-card">
+        <div class="category-content">
+          <span class="category-icon">▶</span>
+          <h2>Séries</h2>
+          <p>Explore des séries captivantes.</p>
+          <span class="category-button">
+            Voir les séries
+          </span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+
+
+   
+
+  
+</body>
+</html>
+
+
